@@ -18,16 +18,19 @@
   },
   "stocks": {
     "QQQ": "QQQ",
-    "SOFI": "SOFI",
     "MSTR": "MSTR",
-    "NKE": "NKE",
     "NVDA": "NVDA",
-    "GOOGL": "GOOGL",
-    "AAPL": "AAPL",
     "RKLB": "RKLB",
-    "SHOP": "SHOP",
-    "JET2": "JET2.L",
-    "POET": "POET"
+    "SOFI": "SOFI",
+    "POET": "POET",
+    "SPCE": "SPCE",
+    "IRDM": "IRDM",
+    "SNAP": "SNAP",
+    "JDG": "JDG.L",
+    "COIN": "COIN",
+    "GRAL": "GRAL",
+    "WKHS": "WKHS",
+    "BNGO": "BNGO"
   },
   "fx": {
     "GBPUSD": "GBPUSD=X"
