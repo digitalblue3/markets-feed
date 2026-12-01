@@ -13,7 +13,8 @@
     "DOT": "polkadot",
     "SUI": "sui",
     "PYTH": "pyth-network",
-    "FET": "fetch-ai"
+    "FET": "fetch-ai",
+    "ETH": "ethereum"
   },
   "stocks": {
     "QQQ": "QQQ",
