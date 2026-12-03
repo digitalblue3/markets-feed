@@ -1,2 +1,1 @@
-2026-12-01T15:11:25Z
-kick 2026-12-02T15:11Z (markets agent: feed stale since 04:13Z)
+2026-12-03T07:11:42Z
